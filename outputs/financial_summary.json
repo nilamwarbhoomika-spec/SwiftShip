@@ -1,0 +1,55 @@
+{
+    "analysis_date": "2026-12-31 12:00:00",
+    "total_gross_exposure_usd": 173115.0,
+    "exception_summary": {
+        "SLA Breach": {
+            "count": 26,
+            "amount_at_risk_usd": 139907.0
+        },
+        "Billing Overcharge": {
+            "count": 36,
+            "amount_at_risk_usd": 2710.0
+        },
+        "Stalled Shipment": {
+            "count": 6,
+            "amount_at_risk_usd": 30048.0
+        },
+        "Orphan / Conflict": {
+            "count": 6,
+            "amount_at_risk_usd": 450.0
+        }
+    },
+    "carrier_summary": {
+        "BlueDart": 32467.0,
+        "DHL": 56626.0,
+        "Delhivery": 20578.0,
+        "FedEx": 56319.0,
+        "Unknown": 7125.0
+    },
+    "top_three_fixes": [
+        {
+            "exception_type": "SLA Breach",
+            "amount_at_risk_usd": 139907.0,
+            "record_count": 26
+        },
+        {
+            "exception_type": "Stalled Shipment",
+            "amount_at_risk_usd": 30048.0,
+            "record_count": 6
+        },
+        {
+            "exception_type": "Billing Overcharge",
+            "amount_at_risk_usd": 2710.0,
+            "record_count": 36
+        }
+    ],
+    "assumptions": {
+        "currency": "USD",
+        "billing_tolerance_usd": 5,
+        "sla_exposure": "Order value is used as an exposure proxy, not a contractual penalty.",
+        "stalled_exposure": "Order value is used as an exposure proxy, not an actual financial loss.",
+        "gross_exposure": "May count the same order under multiple exception categories.",
+        "sla_date_rule": "Calendar-date comparison against promised delivery date.",
+        "cancelled_orders": "Excluded from SLA and stalled shipment detection."
+    }
+}

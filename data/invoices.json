@@ -1,0 +1,498 @@
+[
+    {
+        "invoice_id": "INV001",
+        "order_id": "ORD001",
+        "carrier": "DHL",
+        "amount": "USD 140.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-07"
+    },
+    {
+        "invoice_id": "INV002",
+        "order_id": "ORD002",
+        "carrier": "DHL",
+        "amount": "$100.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-14"
+    },
+    {
+        "invoice_id": "INV003",
+        "order_id": "ORD003",
+        "carrier": "FedEx",
+        "amount": "USD 290.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-11"
+    },
+    {
+        "invoice_id": "INV004",
+        "order_id": "ORD004",
+        "carrier": "FedEx",
+        "amount": "$350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-11"
+    },
+    {
+        "invoice_id": "INV005",
+        "order_id": "ORD005",
+        "carrier": "Delhivery",
+        "amount": "USD 300.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-04"
+    },
+    {
+        "invoice_id": "INV006",
+        "order_id": "ORD006",
+        "carrier": "DHL",
+        "amount": "$350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-10"
+    },
+    {
+        "invoice_id": "INV007",
+        "order_id": "ORD007",
+        "carrier": "BlueDart",
+        "amount": "USD 300.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-10"
+    },
+    {
+        "invoice_id": "INV008",
+        "order_id": "ORD008",
+        "carrier": "",
+        "amount": "$400.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-14"
+    },
+    {
+        "invoice_id": "INV009",
+        "order_id": "ORD009",
+        "carrier": "DHL",
+        "amount": "USD 150.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-13"
+    },
+    {
+        "invoice_id": "INV010",
+        "order_id": "ORD010",
+        "carrier": "DHL",
+        "amount": "$300.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-10"
+    },
+    {
+        "invoice_id": "INV011",
+        "order_id": "ORD011",
+        "carrier": "FedEx",
+        "amount": "USD 250.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-05"
+    },
+    {
+        "invoice_id": "INV012",
+        "order_id": "ORD012",
+        "carrier": "DHL",
+        "amount": "$300.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-14"
+    },
+    {
+        "invoice_id": "INV013",
+        "order_id": "ORD013",
+        "carrier": "Delhivery",
+        "amount": "USD 400.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-13"
+    },
+    {
+        "invoice_id": "INV014",
+        "order_id": "ORD014",
+        "carrier": "DHL",
+        "amount": "$200.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-06"
+    },
+    {
+        "invoice_id": "INV015",
+        "order_id": "ORD015",
+        "carrier": "DHL",
+        "amount": "USD 350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-10"
+    },
+    {
+        "invoice_id": "INV016",
+        "order_id": "ORD016",
+        "carrier": "Delhivery",
+        "amount": "$170.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-01"
+    },
+    {
+        "invoice_id": "INV017",
+        "order_id": "ORD017",
+        "carrier": "BlueDart",
+        "amount": "USD 300.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-10"
+    },
+    {
+        "invoice_id": "INV018",
+        "order_id": "ORD018",
+        "carrier": "FedEx",
+        "amount": "$100.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-14"
+    },
+    {
+        "invoice_id": "INV019",
+        "order_id": "ORD019",
+        "carrier": "FedEx",
+        "amount": "USD 350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-11"
+    },
+    {
+        "invoice_id": "INV020",
+        "order_id": "ORD020",
+        "carrier": "Delhivery",
+        "amount": "$320.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-15"
+    },
+    {
+        "invoice_id": "INV021",
+        "order_id": "ORD021",
+        "carrier": "BlueDart",
+        "amount": "USD 120.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-07"
+    },
+    {
+        "invoice_id": "INV022",
+        "order_id": "ORD022",
+        "carrier": "Delhivery",
+        "amount": "$250.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-16"
+    },
+    {
+        "invoice_id": "INV023",
+        "order_id": "ORD023",
+        "carrier": "BlueDart",
+        "amount": "USD 250.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-06"
+    },
+    {
+        "invoice_id": "INV024",
+        "order_id": "ORD024",
+        "carrier": "",
+        "amount": "$200.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-03"
+    },
+    {
+        "invoice_id": "INV025",
+        "order_id": "ORD025",
+        "carrier": "FedEx",
+        "amount": "USD 150.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-11"
+    },
+    {
+        "invoice_id": "INV026",
+        "order_id": "ORD026",
+        "carrier": "DHL",
+        "amount": "$140.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-08"
+    },
+    {
+        "invoice_id": "INV027",
+        "order_id": "ORD027",
+        "carrier": "BlueDart",
+        "amount": "USD 250.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-10"
+    },
+    {
+        "invoice_id": "INV028",
+        "order_id": "ORD028",
+        "carrier": "Delhivery",
+        "amount": "$250.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-07"
+    },
+    {
+        "invoice_id": "INV029",
+        "order_id": "ORD029",
+        "carrier": "FedEx",
+        "amount": "USD 100.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-01"
+    },
+    {
+        "invoice_id": "INV030",
+        "order_id": "ORD030",
+        "carrier": "FedEx",
+        "amount": "$90.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-08"
+    },
+    {
+        "invoice_id": "INV031",
+        "order_id": "ORD031",
+        "carrier": "DHL",
+        "amount": "USD 120.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-03"
+    },
+    {
+        "invoice_id": "INV032",
+        "order_id": "ORD032",
+        "carrier": "Delhivery",
+        "amount": "$320.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-14"
+    },
+    {
+        "invoice_id": "INV033",
+        "order_id": "ORD033",
+        "carrier": "FedEx",
+        "amount": "USD 350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-07"
+    },
+    {
+        "invoice_id": "INV034",
+        "order_id": "ORD034",
+        "carrier": "Delhivery",
+        "amount": "$350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-13"
+    },
+    {
+        "invoice_id": "INV035",
+        "order_id": "ORD035",
+        "carrier": "DHL",
+        "amount": "USD 270.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-13"
+    },
+    {
+        "invoice_id": "INV036",
+        "order_id": "ORD036",
+        "carrier": "FedEx",
+        "amount": "$300.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-05"
+    },
+    {
+        "invoice_id": "INV037",
+        "order_id": "ORD037",
+        "carrier": "FedEx",
+        "amount": "USD 350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-01"
+    },
+    {
+        "invoice_id": "INV038",
+        "order_id": "ORD038",
+        "carrier": "DHL",
+        "amount": "$290.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-14"
+    },
+    {
+        "invoice_id": "INV039",
+        "order_id": "ORD039",
+        "carrier": "FedEx",
+        "amount": "USD 250.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-06"
+    },
+    {
+        "invoice_id": "INV040",
+        "order_id": "ORD040",
+        "carrier": "DHL",
+        "amount": "$350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-15"
+    },
+    {
+        "invoice_id": "INV041",
+        "order_id": "ORD041",
+        "carrier": "Delhivery",
+        "amount": "USD 240.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-08"
+    },
+    {
+        "invoice_id": "INV042",
+        "order_id": "ORD042",
+        "carrier": "BlueDart",
+        "amount": "$90.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-15"
+    },
+    {
+        "invoice_id": "INV043",
+        "order_id": "ORD043",
+        "carrier": "DHL",
+        "amount": "USD 300.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-15"
+    },
+    {
+        "invoice_id": "INV044",
+        "order_id": "ORD044",
+        "carrier": "DHL",
+        "amount": "$250.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-11"
+    },
+    {
+        "invoice_id": "INV045",
+        "order_id": "ORD045",
+        "carrier": "FedEx",
+        "amount": "USD 120.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-14"
+    },
+    {
+        "invoice_id": "INV046",
+        "order_id": "ORD046",
+        "carrier": "DHL",
+        "amount": "$350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-15"
+    },
+    {
+        "invoice_id": "INV047",
+        "order_id": "ORD047",
+        "carrier": "FedEx",
+        "amount": "USD 150.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-16"
+    },
+    {
+        "invoice_id": "INV048",
+        "order_id": "ORD048",
+        "carrier": "BlueDart",
+        "amount": "$220.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-09"
+    },
+    {
+        "invoice_id": "INV049",
+        "order_id": "ORD049",
+        "carrier": "DHL",
+        "amount": "USD 300.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-09"
+    },
+    {
+        "invoice_id": "INV050",
+        "order_id": "ORD050",
+        "carrier": "FedEx",
+        "amount": "$150.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-16"
+    },
+    {
+        "invoice_id": "INV051",
+        "order_id": "ORD051",
+        "carrier": "FedEx",
+        "amount": "USD 400.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-08"
+    },
+    {
+        "invoice_id": "INV052",
+        "order_id": "ORD052",
+        "carrier": "BlueDart",
+        "amount": "$150.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-15"
+    },
+    {
+        "invoice_id": "INV053",
+        "order_id": "ORD053",
+        "carrier": "FedEx",
+        "amount": "USD 190.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-10"
+    },
+    {
+        "invoice_id": "INV054",
+        "order_id": "ORD054",
+        "carrier": "BlueDart",
+        "amount": "$200.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-09"
+    },
+    {
+        "invoice_id": "INV055",
+        "order_id": "ORD055",
+        "carrier": "BlueDart",
+        "amount": "USD 100.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-11"
+    },
+    {
+        "invoice_id": "INV056",
+        "order_id": "ORD056",
+        "carrier": "FedEx",
+        "amount": "$350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-03"
+    },
+    {
+        "invoice_id": "INV057",
+        "order_id": "ORD057",
+        "carrier": "DHL",
+        "amount": "USD 150.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-05"
+    },
+    {
+        "invoice_id": "INV058",
+        "order_id": "ORD058",
+        "carrier": "FedEx",
+        "amount": "$150.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-13"
+    },
+    {
+        "invoice_id": "INV059",
+        "order_id": "ORD059",
+        "carrier": "DHL",
+        "amount": "USD 250.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-05"
+    },
+    {
+        "invoice_id": "INV060",
+        "order_id": "ORD060",
+        "carrier": "BlueDart",
+        "amount": "$400.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-07"
+    },
+    {
+        "invoice_id": "INV006",
+        "order_id": "ORD006",
+        "carrier": "DHL",
+        "amount": "$350.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-10"
+    },
+    {
+        "invoice_id": "INV_ORPHAN_001",
+        "order_id": "UNKNOWN999",
+        "carrier": "DHL",
+        "amount": "$450.00",
+        "currency": "USD",
+        "invoice_date": "2026-12-20"
+    }
+]
